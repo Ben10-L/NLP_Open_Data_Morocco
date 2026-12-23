@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
+# Copies des sources, à publier seulement après vérification des licences.
+data/raw/
+data/corpus.csv
+data/processed.csv
+data/scraped_datasets.csv
+# Modèles et matrices générés localement.
+results/*.model*
+results/*.npz
+.nlp/
